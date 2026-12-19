@@ -7,11 +7,11 @@ Documento de planificación con dos bloques:
 
 | Archivo | Rol |
 |---|---|
-| `Taller_estudiantes.docx` | Consigna: Partes A–F (16 preguntas) + 8 preguntas conceptuales |
-| `Taller_estudiantes_Colab.ipynb` | Cuaderno guiado (16 pasos, celdas «✍️ Su respuesta» para D–F) |
-| `BASE_FINAL_alzheimer_2015_2024_PREPARADA.xlsx` | Base de datos (10 hojas); el análisis usa la hoja `Base_2015_2024` |
-| `ACP_Biplots_Alzheimer_Colab.ipynb` | Material de clase; funciones reutilizables (`indicadores`, `acp_correlaciones`, `biplot`, `acm`, `afdm`) |
-| `Analisis_de_Componentes_Principales_ACP_y_Biplot.pdf` | Apoyo teórico |
+| `requirements/Taller_estudiantes.docx` | Consigna: Partes A–F (16 preguntas) + 8 preguntas conceptuales |
+| `develop/Taller_estudiantes_Colab.ipynb` | Cuaderno guiado (16 pasos, celdas «✍️ Su respuesta» para D–F) |
+| `develop/BASE_FINAL_alzheimer_2015_2024_PREPARADA.xlsx` | Base de datos (10 hojas); el análisis usa la hoja `Base_2015_2024` |
+| `develop/ACP_Biplots_Alzheimer_Colab.ipynb` | Material de clase; funciones reutilizables (`indicadores`, `acp_correlaciones`, `biplot`, `acm`, `afdm`) |
+| `references/Analisis_de_Componentes_Principales_ACP_y_Biplot.pdf` | Apoyo teórico |
 
 **Entrega** (según el docx): cuaderno `.ipynb` ejecutado (todas las celdas con salida) + PDF de máximo 3 páginas con gráficos y respuestas. Trabajo individual. En clase se completan las Partes A–C; D–F se entregan después.
 
